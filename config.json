@@ -1,0 +1,9 @@
+{
+  "dataset_root": "./data/videos",
+  "output_root": "./runs",
+  "model_assets": "./assets/wan-14b",
+  "model": {"adapter": "model_adapters.wan_vace", "variant": "14B", "h100_offload": true},
+  "devices": [0, 1, 2, 3],
+  "clips": {"min_seconds": 7, "max_seconds": 15, "long_edge": 512, "frames": 81},
+  "training": {"epochs": 3, "accumulation": 4, "lr": 0.00001, "relit_steps": 25, "object_batch": 1, "checkpoint_every": 100}
+}
